@@ -7,11 +7,62 @@ Esta aproximación es denominada “simple” debido a que utiliza tan solo un p
 ***
 RESULTADO: 
 
-El valor que se obtuvo es de: 1.7194948334980429
+El valor que se obtuvo de la PRIMERA FUNCIÓN: 7.333333333333333
 
-El valor que se esperaba es de: 1.71
+El valor que se esperaba de la PRIMERA FUNCIÓN: 7.33
 
-El margen de error es de: 0.00949483349804292
+El margen de error de la PRIMERA FUNCIÓN: 0.0033333333333329662
+
+========================================
+
+El valor que se obtuvo de la SEGUNDA FUNCIÓN: 8.0
+
+El valor que se esperaba de la SEGUNDA FUNCIÓN: 8.0
+
+El margen de error de la SEGUNDA FUNCIÓN: 0.0
+
+========================================
+
+El valor que se obtuvo de la TERCER FUNCIÓN: 4.666666666666667
+
+El valor que se esperaba de la TERCERA FUNCIÓN: 3.33
+
+El margen de error de la TERCERA FUNCIÓN: 1.336666666666667
+
+========================================
+
+El valor que se obtuvo de la CUARTA FUNCIÓN: 1.0999999999999999
+
+El valor que se esperaba de la CUARTA FUNCIÓN: 1.09861
+
+El margen de error de la CUARTA FUNCIÓN: 0.0013899999999997803
+
+========================================
+
+El valor que se obtuvo de la QUINTA FUNCIÓN: 1.7194948334980429
+
+El valor que se esperaba de la QUINTA FUNCIÓN: 1.71
+
+El margen de error de la QUINTA FUNCIÓN: 0.00949483349804292
+
+========================================
+
+El valor que se obtuvo de la SEXTA FUNCIÓN: 0.8288488508162422
+
+El valor que se esperaba de la SEXTA FUNCIÓN: 0.8284
+
+El margen de error de la SEXTA FUNCIÓN: 4.488508162421301E-4
+
+========================================
+
+El valor que se obtuvo de la SEPTIMA FUNCIÓN: 0.7833333333333333
+
+El valor que se esperaba de la SEPTIMA FUNCIÓN: 0.785398
+
+El margen de error de la SEPTIMA FUNCIÓN: 0.0020646666666667146
+
+========================================
+
 ***
 El tipo de dato que devolverá la función integracion:
 ***
