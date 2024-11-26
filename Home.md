@@ -14,18 +14,28 @@ def integracionSimpson(f: (Double => Double), a: Double, b: Double): Double = {
   ((b - a) * ((f(a) + 4 * f(divi) + f(b)))) / 6
 
 }
-var n: Double => Double = (x: Double) => math.pow(2.72,x)
 
-def margenError (e : Double, o: Double) : Double = (e - o)
+//var n: Double => Double = (x: Double) => math.pow(2.72,x)
 
-var seEspera = 1.71
-var obtengo = integracionSimpson(n, 0, 1)
+var n: Double => Double = (x: Double) => 1/(1 + (x * x))
+
+
+def margenError(e : Double, o: Double) : Double = (e - o).abs
+
+
+//var seEspera: Double = 1.71
+
+var seEspera: Double = 0.7853
+
+var obtengo: Double = integracionSimpson(n, 0, 1)
+
 
 println("El valor que se obtuvo es de: " + obtengo)
 
 println("El valor que se esperaba es de: " + seEspera)
 
 println("El margen de error es de: " + margenError(obtengo, seEspera))
+
 ***
 RESULTADO: 
 
